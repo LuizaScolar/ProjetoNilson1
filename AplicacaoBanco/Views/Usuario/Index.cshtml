@@ -1,0 +1,121 @@
+﻿@model IEnumerable<AplicacaoBanco.Models.Usuario>
+// a view recebe uma lista de usuários
+
+@{
+    ViewData["Title"] = "Index";
+    // título da página
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="CadastrarUsuario">Criar novo</a>
+    <!-- link pra tela de cadastro -->
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.IdUsu)
+                <!-- pega o nome do campo definido no Model (Display) -->
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.nomeUsu)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Cargo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DataNasc)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.CEP)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Estado)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Cidade)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Bairro)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Logradouro)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Complemento)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Numero)
+            </th>
+            <th></th>
+            <!-- coluna de ações -->
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <!-- percorre todos os usuários -->
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.IdUsu)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.nomeUsu)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Cargo)
+                </td>
+                <td>
+                    @item.DataNasc.ToString("dd/MM/yyyy")
+                    <!-- formata a data manualmente -->
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.CEP)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Estado)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Cidade)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Bairro)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Logradouro)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Complemento)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Numero)
+                </td>
+
+                <td>
+                    <!-- ações do usuário -->
+
+                    <button type="button" class="btn btn-warning">
+                        @Html.ActionLink("Editar", "AtualizarUsuario", new { id = item.IdUsu })
+                        <!-- vai pra tela de edição -->
+                    </button>
+
+                    <button type="button" class="btn btn-secondary">
+                        @Html.ActionLink("Detalhes", "DetalhesUsuario", new { id = item.IdUsu })
+                        <!-- mostra detalhes -->
+                    </button>
+
+                    <button type="button" class="btn btn-danger">
+                        @Html.ActionLink("Excluir", "ExcluirUsuario", new { id = item.IdUsu },
+                                 new { onclick = "return confirm('Deseja realmente desativar?');" })
+                        <!-- botão de excluir com confirmação -->
+                    </button>
+                </td>
+
+            </tr>
+        }
+    </tbody>
+</table>
