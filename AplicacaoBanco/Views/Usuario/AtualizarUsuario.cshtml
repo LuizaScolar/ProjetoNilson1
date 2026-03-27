@@ -1,0 +1,118 @@
+﻿@model AplicacaoBanco.Models.Usuario
+// essa view recebe um usuário específico
+
+@{
+    ViewData["Title"] = "AtualizarUsuario";
+    // título da página
+}
+
+<h1>AtualizarUsuario</h1>
+
+<h4>Usuario</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="AtualizarUsuario">
+            <!-- envia os dados pro método AtualizarUsuario (POST) -->
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <!-- mostra erros gerais -->
+
+            <div class="form-group">
+                <label asp-for="IdUsu" class="control-label"></label>
+
+                <input asp-for="IdUsu" class="form-control" readonly style="pointer-events:none;" />
+                <!-- mostra o ID mas impede edição -->
+
+                <span asp-validation-for="IdUsu" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="nomeUsu" class="control-label"></label>
+                <input asp-for="nomeUsu" class="form-control" />
+                <span asp-validation-for="nomeUsu" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Cargo" class="control-label"></label>
+                <input asp-for="Cargo" class="form-control" />
+                <span asp-validation-for="Cargo" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="DataNasc" class="control-label"></label>
+
+                <input asp-for="DataNasc" class="form-control" />
+                <!-- aqui não tem type="date", então vira texto comum -->
+
+                <span asp-validation-for="DataNasc" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="CEP" class="control-label"></label>
+                <input type="text" asp-for="CEP" class="form-control" />
+                <span asp-validation-for="CEP" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Estado" class="control-label"></label>
+                <input type="text" asp-for="Estado" class="form-control" />
+                <span asp-validation-for="Estado" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Cidade" class="control-label"></label>
+                <input type="text" asp-for="Cidade" class="form-control" />
+                <span asp-validation-for="Cidade" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Bairro" class="control-label"></label>
+                <input type="text" asp-for="Bairro" class="form-control" />
+                <span asp-validation-for="Bairro" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Logradouro" class="control-label"></label>
+                <input type="text" asp-for="Logradouro" class="form-control" />
+                <span asp-validation-for="Logradouro" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Complemento" class="control-label"></label>
+                <input type="text" asp-for="Complemento" class="form-control" />
+                <!-- campo opcional -->
+
+                <span asp-validation-for="Complemento" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Numero" class="control-label"></label>
+
+                <input type="number" asp-for="Numero" class="form-control" />
+                <span asp-validation-for="Numero" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Salvar" class="btn btn-primary" />
+                <!-- envia atualização -->
+
+                <a class="btn btn-secondary" asp-action="Index">Voltar</a>
+                <!-- volta sem salvar -->
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+    <!-- link duplicado de voltar -->
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <!-- ativa validação no front -->
+}
