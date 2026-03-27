@@ -3,16 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|c:\\users\\scola\\onedrive\\\u00E1rea de trabalho\\a.t\\pw\\projetonilson1\\projetonilson1\\aplicacaobanco\\views\\usuario\\detalhesusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|solutionrelative:aplicacaobanco\\views\\usuario\\detalhesusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|c:\\users\\scola\\onedrive\\\u00E1rea de trabalho\\a.t\\pw\\projetonilson1\\projetonilson1\\aplicacaobanco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|solutionrelative:aplicacaobanco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|c:\\users\\scola\\onedrive\\\u00E1rea de trabalho\\a.t\\pw\\projetonilson1\\projetonilson1\\aplicacaobanco\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|solutionrelative:aplicacaobanco\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|c:\\users\\scola\\onedrive\\\u00E1rea de trabalho\\a.t\\pw\\projetonilson1\\projetonilson1\\aplicacaobanco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|solutionrelative:aplicacaobanco\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -31,27 +27,15 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "DetalhesUsuario.cshtml",
-              "DocumentMoniker": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Usuario\\DetalhesUsuario.cshtml",
-              "RelativeDocumentMoniker": "AplicacaoBanco\\Views\\Usuario\\DetalhesUsuario.cshtml",
-              "ToolTip": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Usuario\\DetalhesUsuario.cshtml",
-              "RelativeToolTip": "AplicacaoBanco\\Views\\Usuario\\DetalhesUsuario.cshtml",
-              "ViewState": "AgIAAFEAAAAAAAAAAAAAwGkAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-17T11:42:56.65Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Program.cs",
               "RelativeDocumentMoniker": "AplicacaoBanco\\Program.cs",
               "ToolTip": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Program.cs",
               "RelativeToolTip": "AplicacaoBanco\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAwCwAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-10T11:56:50.369Z"
+              "WhenOpened": "2026-03-10T11:56:50.369Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
