@@ -1,0 +1,113 @@
+﻿@model AplicacaoBanco.Models.Usuario
+// define que essa view usa o model Usuario
+
+@{
+    ViewData["Title"] = "CadastrarUsuario";
+    // define o título da página
+}
+
+<h1>CadastrarUsuario</h1>
+
+<h4>Usuario</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="CadastrarUsuario">
+            <!-- form que envia os dados pro método CadastrarUsuario do controller -->
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <!-- mostra erros gerais de validação -->
+
+            <div class="form-group">
+                <label asp-for="nomeUsu" class="control-label"></label>
+                <!-- label automático baseado no model -->
+
+                <input asp-for="nomeUsu" class="form-control" />
+                <!-- input ligado ao campo nomeUsu -->
+
+                <span asp-validation-for="nomeUsu" class="text-danger"></span>
+                <!-- mostra erro específico desse campo -->
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Cargo" class="control-label"></label>
+                <input asp-for="Cargo" class="form-control" />
+                <span asp-validation-for="Cargo" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="DataNasc" class="control-label"></label>
+
+                <input type="date" asp-for="DataNasc" class="form-control" />
+                <!-- força o input como calendário -->
+
+                <span asp-validation-for="DataNasc" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="CEP" class="control-label"></label>
+                <input type="text" asp-for="CEP" class="form-control" />
+                <span asp-validation-for="CEP" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Estado" class="control-label"></label>
+                <input type="text" asp-for="Estado" class="form-control" />
+                <span asp-validation-for="Estado" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Cidade" class="control-label"></label>
+                <input type="text" asp-for="Cidade" class="form-control" />
+                <span asp-validation-for="Cidade" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Bairro" class="control-label"></label>
+                <input type="text" asp-for="Bairro" class="form-control" />
+                <span asp-validation-for="Bairro" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Logradouro" class="control-label"></label>
+                <input type="text" asp-for="Logradouro" class="form-control" />
+                <span asp-validation-for="Logradouro" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Complemento" class="control-label"></label>
+                <input type="text" asp-for="Complemento" class="form-control" />
+                <!-- campo opcional -->
+
+                <span asp-validation-for="Complemento" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Numero" class="control-label"></label>
+
+                <input type="number" asp-for="Numero" class="form-control" />
+                <!-- aceita só número -->
+
+                <span asp-validation-for="Numero" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Cadastrar" class="btn btn-primary" />
+                <!-- botão que envia o form -->
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+    <!-- link pra voltar -->
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+    <!-- ativa validação no front (javascript) -->
+}
