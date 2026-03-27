@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|c:\\users\\scola\\onedrive\\\u00E1rea de trabalho\\a.t\\pw\\projetonilson1\\projetonilson1\\aplicacaobanco\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|solutionrelative:aplicacaobanco\\views\\usuario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|c:\\users\\scola\\onedrive\\\u00E1rea de trabalho\\a.t\\pw\\projetonilson1\\projetonilson1\\aplicacaobanco\\views\\usuario\\atualizarusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{55AE3CCE-CABB-49E3-BEA6-4F291F72307F}|AplicacaoBanco\\AplicacaoBanco.csproj|solutionrelative:aplicacaobanco\\views\\usuario\\atualizarusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -39,31 +35,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Usuario\\Index.cshtml",
-              "RelativeDocumentMoniker": "AplicacaoBanco\\Views\\Usuario\\Index.cshtml",
-              "ToolTip": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Usuario\\Index.cshtml",
-              "RelativeToolTip": "AplicacaoBanco\\Views\\Usuario\\Index.cshtml",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAAwHgAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-17T00:37:05.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
               "Title": "AtualizarUsuario.cshtml",
               "DocumentMoniker": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Usuario\\AtualizarUsuario.cshtml",
               "RelativeDocumentMoniker": "AplicacaoBanco\\Views\\Usuario\\AtualizarUsuario.cshtml",
               "ToolTip": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Usuario\\AtualizarUsuario.cshtml",
               "RelativeToolTip": "AplicacaoBanco\\Views\\Usuario\\AtualizarUsuario.cshtml",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAqwA4AAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAwHUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-17T11:22:32.094Z"
+              "WhenOpened": "2026-03-17T11:22:32.094Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "DetalhesUsuario.cshtml",
               "DocumentMoniker": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Usuario\\DetalhesUsuario.cshtml",
               "RelativeDocumentMoniker": "AplicacaoBanco\\Views\\Usuario\\DetalhesUsuario.cshtml",
@@ -75,7 +59,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Program.cs",
               "RelativeDocumentMoniker": "AplicacaoBanco\\Program.cs",
@@ -87,7 +71,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\scola\\OneDrive\\\u00C1rea de Trabalho\\A.T\\PW\\ProjetoNilson1\\ProjetoNilson1\\AplicacaoBanco\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "AplicacaoBanco\\Views\\Shared\\_Layout.cshtml",

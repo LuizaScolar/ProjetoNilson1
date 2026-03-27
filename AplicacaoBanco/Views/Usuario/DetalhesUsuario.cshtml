@@ -1,0 +1,106 @@
+﻿@model AplicacaoBanco.Models.Usuario
+// essa view recebe um único usuário
+
+@{
+    ViewData["Title"] = "DetalhesUsuario";
+    // título da página
+}
+
+<h1>DetalhesUsuario</h1>
+
+<div>
+    <h4>Usuario</h4>
+    <hr />
+
+    <dl class="row">
+        <!-- dl = description list (tipo lista de detalhes) -->
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.IdUsu)
+            <!-- nome do campo -->
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.IdUsu)
+            <!-- valor do campo -->
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.nomeUsu)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.nomeUsu)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Cargo)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Cargo)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.DataNasc)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.DataNasc)
+            <!-- usa formatação padrão do model -->
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.CEP)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.CEP)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Estado)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Estado)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Cidade)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Cidade)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Bairro)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Bairro)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Logradouro)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Logradouro)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Complemento)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Complemento)
+        </dd>
+
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model.Numero)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Numero)
+        </dd>
+    </dl>
+</div>
+
+<div>
+    @Html.ActionLink("Edit", "AtualizarUsuario", new { id = Model.IdUsu })
+    <!-- botão pra editar esse usuário -->
+    |
+    <a asp-action="Index">Back to List</a>
+    <!-- volta pra lista -->
+</div>
